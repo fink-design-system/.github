@@ -4,6 +4,7 @@
 </picture>
 
 <p>
+  <a href="https://www.npmjs.com/package/@fink-ui/react"><img alt="npm" src="https://img.shields.io/npm/v/@fink-ui/react?style=flat-square&label=npm&color=3b2fc9"></a>
   <a href="https://fink-design-system.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-fink--design--system.github.io-3b2fc9?style=flat-square"></a>
   <a href="https://public-ui.github.io"><img alt="Basis: KoliBri 5" src="https://img.shields.io/badge/Basis-KoliBri%205-2a1f9e?style=flat-square"></a>
   <img alt="WCAG 2.2 AA" src="https://img.shields.io/badge/WCAG-2.2%20AA-2a1f9e?style=flat-square">
@@ -27,7 +28,7 @@ KoliBri-Bausteinen.
   Komponenten `Fink*`.
 - **47 eigene Komponenten**, etwa Stepper, Aufgabenliste, Datei-Upload, Tag-Eingabe, Consent-Banner, Tour und
   Transfer-Liste.
-- **Ein Paket je Framework:** `@fink/react`, `@fink/vue`, `@fink/angular` oder `@fink/components` für HTML ohne
+- **Ein Paket je Framework:** `@fink-ui/react`, `@fink-ui/vue`, `@fink-ui/angular` oder `@fink-ui/components` für HTML ohne
   Framework. KoliBri und das Theme kommen mit, dazu genau ein Stylesheet, `fink.css`.
 - **Ein Theme für alles.** KoliBri und die eigenen Komponenten teilen dieselben Design Tokens. Ein eigenes Theme leitet
   sich mit `defineFinkTheme({ extends })` von einem vorhandenen ab und ändert nur, was abweicht.
@@ -50,17 +51,19 @@ Messung lud dieselbe Seite (KoliBri-Kern, Default-Theme, eine Komponente) mit Ko
 ## Loslegen
 
 ```bash
-pnpm add @fink/react
+pnpm add @fink-ui/react
 ```
 
 ```tsx
-import '@fink/react/fink.css';
-import { defineCustomElements, FinkButton } from '@fink/react';
+import '@fink-ui/react/fink.css';
+import { defineCustomElements, FinkButton } from '@fink-ui/react';
 
 await defineCustomElements();
 ```
 
-Die Pakete erscheinen unter `@fink/*` auf npm, die erste Vorabversion `0.1.0-next.0` ist in Vorbereitung. Katalog,
+Die Pakete liegen auf npm: [`@fink-ui/components`](https://www.npmjs.com/package/@fink-ui/components),
+[`@fink-ui/react`](https://www.npmjs.com/package/@fink-ui/react), [`@fink-ui/vue`](https://www.npmjs.com/package/@fink-ui/vue) und
+[`@fink-ui/angular`](https://www.npmjs.com/package/@fink-ui/angular), aktuell in Version 0.1.0. Katalog,
 Theming, Patterns und Beispiele stehen auf **[fink-design-system.github.io](https://fink-design-system.github.io)**,
 der Quellcode der Website im Repository
 [fink-design-system.github.io](https://github.com/fink-design-system/fink-design-system.github.io).
